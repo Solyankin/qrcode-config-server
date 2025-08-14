@@ -1,0 +1,5 @@
+application:
+  url: "http://localhost/api/v1/hello"  
+  qr-code:
+    size: 250                                  
+    color: "#000000"   
